@@ -50,24 +50,25 @@ Commencer par une valeur acceptable pour le champ ‘Stories/Tasks end line’. 
 1. Une fois dans la feuille ‘StroyMapping’ cliquer sur le bouton ‘UPDATE ALL Conditional format. ...’ et patienter un moment (la valeur de ‘Stories/Tasks end line’ affecte considérablement ce temps d’attente).
 
 # Autres fonctionnalité :
+1. Bouton [SHOW ACTIVES] : Ajoutez un filtre pour afficher uniquement les Story actives: "En cours", "Non démarré" et Story avec statut non encore renseigné.
 1. Bouton [SHOW ALL DATA] : Permet d’une seule clique de désactiver tous les filtres appliqués. Utile surtout avant migration des données vers une nouvelle version de l’outil.
 1. Bouton [APPEND NEW STORY] : Permet de se positionner après la dernière story pour permettre la saisie d’une nouvelle.
 1. Bouton [COPY AS NEW STORY] : Ajoute à la fin des stories une nouvelle Story copie de la Story sélectionnée. IL suffit d’avoir le curseur sur la ligne de la Story à copier (pas en dehors !)
 1. Bouton [SNAPSHOT] : Pour les gens qui n’aiment pas les classeurs avec macros. Ce bouton permet de générer une copie du classeur sans les macros (sans le code VBA). Le Snapshot est généré dans le répertoire en cours avec un suffixe indiquant la date et heure de génération.
+6. Bouton [GOTO NEXT RELEASE >] : Actionner ce bouton une fois la release en cours est délivrée et vous voulez passer la release suivante. Le bouton génère une nouvelle copie du classeur mais retirant les Stories finies ou annulées.
+>Les valeurs de la colonne ‘Ref.’ seront généré en conséquence afin qu’une Story aura une Ref unique quel que soit la release.
 1. Bouton [< MIGRATE FROM ...] : Utile si une nouvelle version de l’outil est disponible dans Github et que vous vouliez profiter de ses nouvelles fonctionnalités sans retaper toutes les Stories.
 
 	### Attention : 
 
-	Utiliser ce bouton sur la nouvelle version de l’outil
+	>Utiliser ce bouton sur la nouvelle version de l’outil
 
-	Avant de l’actionner il faut s’assurer que :
-	* Aucun filtre n’est activé sur l’ancien classeur (sinon uniquement les données filtrées qui seront migré vers la novuelle version)
-	* Il faut fermer l’ancien classeur concerné par la migration.
-	Ensuite une fois vous clique sur le bouton vous invite à choisir l’ancien classeur et puis le tour est joué.
-	Si un dialogue vous informer que qu’il y a une grande différence entre les deux versions, vous pouvez toujours continuer. Mais ce cas il faut vérifier si des données manquent ou sont au mauvais endroit.
+	>Avant de l’actionner il faut s’assurer que :
+	>* Aucun filtre n’est activé sur l’ancien classeur (sinon uniquement les données filtrées qui seront migré vers la novuelle version)
+	>* Il faut fermer l’ancien classeur concerné par la migration.
+	>Ensuite une fois vous clique sur le bouton vous invite à choisir l’ancien classeur et puis le tour est joué.
+	>Si un dialogue vous informer que qu’il y a une grande différence entre les deux versions, vous pouvez toujours continuer. Mais ce cas il faut vérifier si des données manquent ou sont au mauvais endroit.
 
-6. Bouton [GOTO NEXT RELEASE >] : Actionner ce bouton une fois la release en cours est délivrée et vous voulez passer la release suivante. Le bouton génère une nouvelle copie du classeur mais retirant les Stories finies ou annulées.
-Les valeurs de la colonne ‘Ref.’ seront généré en conséquence afin qu’une Story aura une Ref unique quel que soit la release.
 
 # Evénements interceptés :
 
